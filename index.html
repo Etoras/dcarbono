@@ -235,6 +235,14 @@ footer{border-top:0.5px solid var(--stone);padding:2rem 2.5rem;display:flex;just
 /* ── LILLAVERK (Aktuellt) ────────────────────────────────────── */
 .lv{display:grid;grid-template-columns:minmax(0,300px) 1fr;gap:2.6rem;align-items:start;margin-bottom:3.6rem;padding-bottom:3rem;border-bottom:0.5px solid var(--stone);}
 .lv figure{margin:0;}
+.proc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0.6rem;margin:1.4rem 0 0.5rem;}
+.proc img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;border:0.5px solid var(--stone);}
+.proc-cap{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14px;color:var(--muted);}
+@media(max-width:560px){.proc{grid-template-columns:repeat(2,minmax(0,1fr));}}
+.k-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:1px;background:var(--stone);border:0.5px solid var(--stone);margin:1.2rem 0 1.4rem;}
+.k-stat{background:var(--black);padding:1.1rem 1rem;}
+.k-stat b{display:block;font-family:'Cormorant Garamond',serif;font-weight:300;font-size:clamp(30px,4vw,44px);line-height:1;color:var(--terra-light);margin-bottom:0.45rem;}
+.k-stat span{font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);}
 .lv img{display:block;width:100%;height:auto;border:0.5px solid var(--stone);}
 .lv figcaption{font-size:11px;color:var(--faint);font-style:italic;margin-top:0.6rem;line-height:1.6;}
 .lv .k-lead{max-width:none;}
@@ -486,9 +494,9 @@ footer{border-top:0.5px solid var(--stone);padding:2rem 2.5rem;display:flex;just
     <div class="stitle"><em>Aktuellt</em> — det som varit, det som kommer</div>
 
     <div class="k-chips">
-      <span class="k-chip">Nytt · 19 dec 2026</span>
+      <span class="k-chip">Lördag 19 dec 2026 · kl 15–17</span>
       <span class="k-chip">Nyverk</span>
-      <span class="k-chip">Utställt verk</span>
+      <span class="k-chip">Verktrilogin</span>
     </div>
 
     <div class="lv">
@@ -497,13 +505,21 @@ footer{border-top:0.5px solid var(--stone);padding:2rem 2.5rem;display:flex;just
         <figcaption>Nyverk · blandteknik på duk: olja, oljekrita och tuschpenna · 70 × 50 cm · 2026</figcaption>
       </figure>
       <div>
-        <div class="k-lead">Nyverk — <em>ett nytt verk</em> sällar sig till Lillaverk hos Barley’s.</div>
-        <div class="k-place">Lördagen den 19 december hängs <strong>Nyverk</strong> upp på <strong>Barley’s Bar, Kvilletorget 20</strong>, bredvid Lillaverk. Så växer det levande galleriet i kvarteret, verk för verk, ur samma praktik som KUAM. Kom förbi, titta och berätta: <em>vad ser du?</em></div>
+        <div class="k-lead">Nyverk — <em>tvillingsyster</em> till Lillaverk, andra verket i Verktrilogin.</div>
+        <div class="k-place">Lördagen den 19 december, kl 15–17, hängs <strong>Nyverk</strong> upp på <strong>Barley’s Bar, Kvilletorget 20</strong>, bredvid Lillaverk. Båda är döttrar till <strong>Kvilleverk</strong>, verket som målades öppet på torget och auktionerades ut i september. Nyverk påbörjades i KUAM, fortsatte i baren och har vuxit där, lördag för lördag. Det här är en minimal händelse: ett verk som hängs på en vägg i kvarteret, för att konstatera det som pågår. Kom förbi, titta och berätta: <em>vad ser du?</em></div>
         <div class="k-tags">
-          <span class="pill k-on">Hängs lördag 19 dec</span>
+          <span class="pill k-on">Lördag 19 dec · kl 15–17</span>
           <span class="pill">Barley’s Bar · Kvilletorget 20</span>
           <span class="pill">Bredvid Lillaverk</span>
         </div>
+        <div class="proc">
+          <img src="img/nyverk-process/1-start.jpg" width="600" height="600" loading="lazy" alt="Nyverk i början: en rosa duk med vågräta penseldrag på ett staffli i lokalen">
+          <img src="img/nyverk-process/2-barleys.jpg" width="600" height="600" loading="lazy" alt="Héctor målar Nyverk vid ett bord i Barley’s Bar">
+          <img src="img/nyverk-process/3-kollage.jpg" width="600" height="600" loading="lazy" alt="Detalj: en hand tecknar med tuschpenna på orangea kollagefragment">
+          <img src="img/nyverk-process/4-linjer.jpg" width="600" height="600" loading="lazy" alt="Detalj: vita linjer målas med fin pensel över den vinröda ytan">
+        </div>
+        <div class="proc-cap">Ur processen · från rosa duk till kollage och linjer, hösten 2026.</div>
+        <a class="p-link" href="https://www.instagram.com/kvilleverk/" target="_blank" rel="noopener">Följ processen på Instagram · @kvilleverk →</a>
       </div>
     </div>
 
@@ -553,27 +569,30 @@ footer{border-top:0.5px solid var(--stone);padding:2rem 2.5rem;display:flex;just
     </div>
 
     <div class="k-chips">
-      <span class="k-chip">Nytt · hösten 2026</span>
+      <span class="k-chip">Fortsätter VT 2027</span>
       <span class="k-chip">Kreativ dans</span>
       <span class="k-chip">Mindre grupper</span>
     </div>
 
     <div class="k-lead">Kreativ dans — <em>närvaro och lekfullhet</em> bär hela processen.</div>
-    <div class="k-place">En kurs skapad för <strong>mindre grupper med intellektuella funktionsnedsättningar</strong>. Metoden väver samman jazz, hiphop, modern dans och improvisation med inslag av yoga, tai-chi, dansteater och gestaltexpressiv dans. Fokus ligger på rytm, koncentration, balans och koreografi — och på att må bra, lära nytt och ha roligt. En fikastund ingår, och deltagarna kan ta med egen musik att dansa till.</div>
+    <div class="k-place">En kurs skapad för <strong>mindre grupper med intellektuella funktionsnedsättningar</strong>. Metoden väver samman jazz, hiphop, modern dans och improvisation med inslag av yoga, tai-chi, dansteater och gestaltexpressiv dans. Fokus ligger på rytm, koncentration, balans och koreografi — och på att må bra, lära nytt och ha roligt. En fikastund ingår, och deltagarna kan ta med egen musik att dansa till. <strong>Kursen fortsätter under vårterminen 2027 på båda platserna</strong>, i Örgryte och i Bergsjön; datum meddelas här.</div>
 
     <div class="k-rounds">
       <div class="k-round">
         <div class="k-round-h">Kreativ dans · Örgryte</div>
-        <div class="k-month"><b>Torsdagar</b><span>17 sep – 3 dec 2026 · kl 16–18.15<br>FUB, Lillatorpsgatan 10, Örgryte</span></div>
+        <div class="k-month"><b>VT 2027</b><span>Fortsätter våren 2027 · datum kommer</span></div>
+        <div class="k-month"><b>HT 2026</b><span>Torsdagar 17 sep – 3 dec 2026 · kl 16–18.15<br>FUB, Lillatorpsgatan 10, Örgryte</span></div>
       </div>
       <div class="k-round">
         <div class="k-round-h">Kreativ dans · Bergsjön</div>
-        <div class="k-month"><b>Torsdagar</b><span>17 sep – 3 dec 2026 · kl 10–11<br>Kulturhuset i Bergsjön, Bergsjöns Kulturhusväg 4A</span></div>
+        <div class="k-month"><b>VT 2027</b><span>Fortsätter våren 2027 · datum kommer</span></div>
+        <div class="k-month"><b>HT 2026</b><span>Torsdagar 17 sep – 3 dec 2026 · kl 10–11<br>Kulturhuset i Bergsjön, Bergsjöns Kulturhusväg 4A</span></div>
       </div>
     </div>
 
     <div class="k-tags">
-      <span class="pill k-on">Anmälan öppen</span>
+      <span class="pill k-on">Fortsätter VT 2027</span>
+      <span class="pill">Örgryte &amp; Bergsjön</span>
       <span class="pill">Fika ingår</span>
       <span class="pill">Ta med egen musik</span>
       <span class="pill">Motorik &amp; samspel</span>
@@ -679,6 +698,16 @@ footer{border-top:0.5px solid var(--stone);padding:2rem 2.5rem;display:flex;just
         <figcaption style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:14px;color:var(--muted);text-align:center;">Affisch · Omgång 3 — <em>Vad ser du?</em></figcaption>
       </figure>
     </div>
+
+    <div class="eye" style="margin:3rem 0 0.2rem;">KUAM 2026 i siffror</div>
+    <div class="k-lead" style="max-width:none;">Ett år på torget — <em>mötet växte utan annonsering</em>.</div>
+    <div class="k-stats">
+      <div class="k-stat"><b>3</b><span>Omgångar 2026</span></div>
+      <div class="k-stat"><b>72</b><span>Möten · Omgång 1</span></div>
+      <div class="k-stat"><b>9→18</b><span>Per gång · utan annonsering</span></div>
+      <div class="k-stat"><b>ca 118</b><span>Möten under året</span></div>
+    </div>
+    <div class="k-place">Sommarens omgångar ute vid Kvilletorget 17 samlade barn, unga, vuxna och äldre i samma samtal: 18 % barn, 28 % unga, 43 % vuxna och 11 % över 65. Ur torget har också vuxit fram verk, platser och samarbeten: Kvilleverk auktionerades ut offentligt på torget, Lillaverk och Nyverk fick en andra plats hos Barley’s Bar, och ett samtal om en utställning på Skövde konsthall pågår. Hösten inomhus visade vad metoden behöver: gatan, och en gemensam synlighet. Arbetet fortsätter 2027.</div>
 
     <div class="k-tags">
       <span class="pill k-on">Gratis &amp; drop-in</span>
